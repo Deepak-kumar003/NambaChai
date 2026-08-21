@@ -1,0 +1,87 @@
+# ==============================================================================
+# HEALTHGRAPH AI - CLEAN CORE APP .GITIGNORE
+# Ignores all dependency libraries, virtual environments, caches, builds & secrets
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# 1. Environment & Secrets
+# ------------------------------------------------------------------------------
+.env
+*.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ------------------------------------------------------------------------------
+# 2. Python Virtual Environments, Libraries & Caches
+# ------------------------------------------------------------------------------
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+pythonenv/
+backend/venv/
+backend/ENV/
+backend/env/
+**/__pycache__/
+**/*.py[cod]
+**/*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ------------------------------------------------------------------------------
+# 3. Node.js, Frontend Libraries & Build Outputs
+# ------------------------------------------------------------------------------
+node_modules/
+**/node_modules/
+frontend/node_modules/
+.next/
+**/.next/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/dist/
+.turbo/
+.vercel/
+.npm
+*.tsbuildinfo
+
+# ------------------------------------------------------------------------------
+# 4. Databases, Vector Stores & Uploaded Binaries
+# ------------------------------------------------------------------------------
+backend/chroma_db/
+**/chroma_db/
+backend/uploads/
+**/uploads/
+*.sqlite
+*.sqlite3
+*.db
+*.log
+
+# ------------------------------------------------------------------------------
+# 5. OS & IDE System Files
+# ------------------------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE Settings
+.vscode/
+.idea/
+*.swp
+*.swo
